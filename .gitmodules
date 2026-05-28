@@ -1,0 +1,6 @@
+[submodule "include/imgui"]
+	path = include/imgui
+	url = https://github.com/ocornut/imgui
+[submodule "assets/noto-emoji"]
+	path = assets/noto-emoji
+	url = https://github.com/googlefonts/noto-emoji
